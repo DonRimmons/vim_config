@@ -127,8 +127,8 @@ augroup END
 "colorscheme elflord
 "colorscheme nord
 "colorscheme retrobox
-"colorscheme simple-dark
-colorscheme codedark
+colorscheme simple-dark
+"colorscheme codedark
 
 " internal palette/base files some themes source but aren't real schemes to select
 let g:colorscheme_blocklist = ['dracula_base']
